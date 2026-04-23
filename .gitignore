@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# GSD planning artifacts (contain absolute paths with username — PII)
+.planning/
+.gsd/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
